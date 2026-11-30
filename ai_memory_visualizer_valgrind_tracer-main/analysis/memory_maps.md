@@ -36,4 +36,3 @@ de type (*use-after-free*). Une fois compilé et exécuté sans Valgrind, la var
 
 ### 3. Revue critique de l'IA
 - **Diagnostic et limite de l'IA :** l'IA repère bien le risque du dépassement de pile si la valeur conditionelle `max_depth` est abusivement grand.
-
