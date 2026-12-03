@@ -6,7 +6,7 @@
  * @next: points to the next node
  *
  * Description: doubly linked list node structure
- *
+ *return: number of nodes
  */
 size_t print_dlistint(const dlistint_t *h)
 {
