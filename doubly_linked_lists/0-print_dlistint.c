@@ -18,7 +18,6 @@ size_t print_dlistint(const dlistint_t *h)
 	{
 		printf("%d\n", h->n);
 		printf("Address of next node: %p\n", (void *)h->next);
-		printf("Address of previous node: %p\n", (void *)h->prev);
 		h = h->next;
 		count++;
 	}
