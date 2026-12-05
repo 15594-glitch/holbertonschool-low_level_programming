@@ -1,10 +1,11 @@
 #include "lists.h"
+
 /**
  * print_dlistint - prints all elements of a doubly linked list
  * @h: pointer to the first node of the list
  *
  * Description: prints the value of each node in the list
- *return: number of nodes
+ * Return: count of nodes printed
  */
 size_t print_dlistint(const dlistint_t *h)
 {
