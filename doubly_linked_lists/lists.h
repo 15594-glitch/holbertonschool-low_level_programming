@@ -36,20 +36,20 @@ typedef struct dlistint_s
 	struct dlistint_s *next;
 } dlistint_t;
 
-int _putchar(char c);
-size_t print_list(const list_t *h);
-size_t list_len(const list_t *h);
-list_t *add_node(list_t **head, const char *str);
-list_t *add_node_end(list_t **head, const char *str);
-void free_list(list_t *head);
-size_t print_dlistint(const dlistint_t *h);
-size_t dlistint_len(const dlistint_t *h);
-dlistint_t *add_dnodeint(dlistint_t **head, const int n);
-dlistint_t *add_dnodeint_end(dlistint_t **head, const int n);
-void free_dlistint(dlistint_t *head);
-dlistint_t *get_dnodeint_at_index(dlistint_t *head, unsigned int index);
-int sum_dlistint(dlistint_t *head);
-dlistint_t *insert_dnodeint_at_index(dlistint_t **h, unsigned int idx, int n);
+int _putchar(char c);/* prints a character to stdout */
+size_t print_list(const list_t *h);/* prints all elements of a list_t list */
+size_t list_len(const list_t *h);/*returns the number of elements in a linked list_t list */
+list_t *add_node(list_t **head, const char *str);/* adds a new node at the beginning of a list_t list */
+list_t *add_node_end(list_t **head, const char *str);/* adds a new node at the end of a list_t list */
+void free_list(list_t *head);/* frees all nodes of a list_t list */
+size_t print_dlistint(const dlistint_t *h);/* prints all elements of a dlistint_t list */
+size_t dlistint_len(const dlistint_t *h);/* returns the number of elements in a dlistint_t list */
+dlistint_t *add_dnodeint(dlistint_t **head, const int n);/* adds a new node at the beginning of a dlistint_t list */
+dlistint_t *add_dnodeint_end(dlistint_t **head, const int n);/* adds a new node at the end of a dlistint_t list */
+void free_dlistint(dlistint_t *head);/* frees all nodes of a dlistint_t list */
+dlistint_t *get_dnodeint_at_index(dlistint_t *head, unsigned int index);/* gets the nth node of a dlistint_t list */
+int sum_dlistint(dlistint_t *head);/* sums all data (n) in a dlistint_t list */
+dlistint_t *insert_dnodeint_at_index(dlistint_t **h, unsigned int idx, int n);/* inserts a new node at a given position in a dlistint_t list */
 
 
 
