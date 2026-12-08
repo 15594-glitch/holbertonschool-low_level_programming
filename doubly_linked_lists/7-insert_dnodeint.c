@@ -14,24 +14,25 @@ dlistint_t *insert_dnodeint_at_index(dlistint_t **h, unsigned int idx, int n)
 	dlistint_t *new_node;
 	unsigned int i;
 
+	if (h == NULL)
+	{
+		return (NULL);
+	}
 	if (idx == 0)
 	{
 		return (add_dnodeint(h, n));
 	}
-	if (h == NULL || *h == NULL)
-	{
-		return (NULL);
-	}
 	current = *h;
-	for (i = 0; i < (idx - 1) && current != NULL; i++)
+	while (i < idx - 1 && current != NULL)
 	{
 		current = current->next;
+		i++;
 	}
 	if (current == NULL)
 	{
 		return (NULL);
 	}
-	new_node = add_dnodeint_end(h, n);
+	new_node = add_dnodeint_end(*h, n);
 		if (new_node == NULL)
 		return (NULL);
 
